@@ -3,7 +3,7 @@
 An attacker bot learns to steal from simulated bank accounts while a PyTorch detector tries to stop it.
 Who wins when the fraudster keeps changing tactics?
 
-![Dashboard](docs/dashboard.png)
+![Money stolen per round](docs/results.svg)
 
 ## How it works
 1. **Simulated bank** (`arena/world.py`): 300 customers with their own habits, stored in SQLite.
